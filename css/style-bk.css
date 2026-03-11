@@ -1,0 +1,401 @@
+body {
+  font-family: "Josefin Sans", "Noto sans JP" , sans-serif;
+  letter-spacing: 0.05em;
+    color: #3c301e;
+}
+
+img {
+    width: 100%;
+}
+/* header */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    border-bottom: 1px solid rgba(241, 238, 228, 0.25);
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+}
+
+.header-logo {
+    width: 200px;
+    margin: 0 auto;
+}
+
+.header-nav {
+    margin-top: 10px;
+}
+
+.header-nave-list {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    position: relative;
+
+}
+
+.header-nav-link {
+    color: white;
+}
+
+#js-menu {
+    position: relative;
+}
+
+.header-nav-drawer {
+    display: none;
+    background-color: rgba(0,0,0,0.25);
+    color: white;
+    position: absolute;
+    padding: 13px;
+    top: 37px;
+    left: 31%;
+    width: 90px;
+    height: auto;
+    line-height: 2;
+    font-size: 13px;
+}
+
+/* 共通クラス */
+.inner {
+    padding: 0px 40px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading-l {
+    color: #fff;
+}
+
+.section-heading-main {
+    display: block;
+    font-size: 40px;
+}
+
+.section-heading-sub {
+    display: block;
+    font-size: 12px;
+}
+
+/* ファーストビュー */
+/* .fv {
+
+} */
+
+.fv-picture img{
+    width: 100%;
+}
+
+/* Aboutセクション */
+.about {
+    padding:40px 0px;
+    background-color:#f1eee4;
+}
+
+.about-text-contents {
+    margin-top: 20px;
+}
+
+.about-text {
+    font-size: 14px;
+    line-height: 2;
+}
+
+.about-text + .about-text {
+    margin-top: 16px;
+}
+
+/* menuセクション */
+.menu {
+    background-color: #f1eee4;
+    padding: 80px 0px;
+}
+
+.menu-item + .menu-item {
+    margin-top: 62px;
+}
+
+
+.menu-text-contents {
+    text-align: center;
+    padding: 16px 10px;
+}
+
+.menu-name-main {
+    font-size: 18px;
+    display: block;
+}
+
+.menu-name-sub {
+    color: #a98c5f;
+    font-size: 12px;
+    display: block;
+    margin-top: 8px;
+}
+
+.menu-text {
+    font-size: 14px;
+    color: #a98c5f;
+    margin-top: 16px;
+}
+
+/* shopセクション */
+.shop {
+    background-image: url(../img/sp/bg-shop.png);
+    background-position: center center;
+    background-size: cover;
+    padding: 80px 0px; 
+}
+
+.shop-inner {
+    padding: 0 20px;
+}
+
+.shop-text {
+    color:#fff;
+    text-align: center;
+    font-size: 14px;
+    line-height: 2; 
+}
+
+.form {
+    margin-top:  40px;
+}
+
+.form-input {
+    width: 100%;
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.7);
+    border: none;
+    font-family: "Josefin Sans", "Noto sans JP" , sans-serif;
+    padding: 14px;
+}
+
+.form-submit {
+    border-radius: 4px;
+    border: none;
+    font-family: "Josefin Sans", "Noto sans JP" , sans-serif;
+    display: block;
+    margin: 10px auto 0;
+    width: 120px;
+    padding: 12px 10px;
+    color: #fff;
+    background-color: #a98c5f;
+}
+
+/* footer */
+.footer {
+    background-color: #3c301e;
+    text-align: center;
+    padding-top: 46px;
+    color: white;
+}
+
+.footer-logo {
+    width: 200px;
+    margin: 0 auto;
+}
+
+
+.footer-nav-list {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    padding: 0 20px;
+}
+
+
+
+.footer-nav-link-text {
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.sns-img {
+    width:56px
+}
+
+.footer-copy-wrapper {
+    border-top: 1px solid rgba(255, 255, 255, 0.7);
+    padding: 12px;
+    margin-top: 46px;
+}
+
+.footer-copylight {
+    font-size: 12px;
+}
+
+.scroll-top {
+    display: none;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    border: solid 1px #3c301e;
+    color: black;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.scroll-top:hover {
+    opacity: 0.7;
+}
+
+/* モーダルで画像の拡大表示*/
+.menu-modal {
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: none;
+}
+
+.menu-bigimg {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  max-width: 60%;
+  margin: auto;
+  display: block;
+}
+
+.menu-img:hover {
+  opacity: 0.7;
+}
+
+/* タブレット、PCサイズの表示 */
+@media screen and (min-width: 768px) {
+    body {
+        letter-spacing: 0.05em;
+        color: #3c301e;
+    }
+
+    .header {
+        padding: 16px;
+    }
+
+    .header-inner {
+        max-width: 1080px;
+        padding: 0 40px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .header-logo {
+        margin: 0;
+    }
+
+    .header-nave-list {
+        gap: 40px;
+    }
+
+    .header-nav-link {
+        transition: opacity 0.3s;
+    }
+
+    .header-nav-link:hover {
+        opacity: 0.7;
+    }
+
+    .inner {
+         max-width: 1080px;
+        padding: 0 40px;
+        margin: 0 auto;
+    }
+
+    .section-heading-main {
+        font-size: 64px;
+    }
+
+    .about {
+        padding: 100px 0px;
+
+    }
+
+    .about-contents {
+        display:  flex;
+        gap:  40px;
+    }
+
+    .about-img {
+        width: 300px;
+    }
+
+    .about-text-contents {
+        margin-top: 27px;
+    }
+
+    .about-text {
+        font-size: 15px;
+    }
+
+    .about-text + .about-text {
+        margin-top: 30px;
+    }
+
+    .menu {
+        padding: 0 0 100px;
+    }
+    .menu-list {
+        display: flex;
+        gap:  20px;
+    }
+
+    .menu-item + .menu-item {
+        margin-top:  0px;
+    }
+
+    .shop {
+    background-image: url(../img/bg-shop.png);
+    background-position: center center;
+    background-size: cover;
+    padding: 60px 0px;
+    }
+
+    .shop-inner {
+        max-width: 600px;
+        margin: 0 auto;
+
+    }
+    .form {
+        display: flex;
+        gap: 20px;
+    }
+
+    .form-submit {
+        margin-top: 0;
+        transition: opacity 0.3s;
+    }
+
+    .form-submit:hover {
+        opacity: 0.7;
+        cursor: pointer;
+    }
+
+    .footer-text{
+        margin-top: 12px;
+        font-size: 13px;
+    }
+
+    .footer-nav-list {
+        gap: 40px;
+    }
+
+    .footer-copylight {
+        font-size: 13px;
+    }
+}
